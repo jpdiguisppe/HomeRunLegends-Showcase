@@ -1,4 +1,4 @@
-# Home Run Legends ⚾
+# Home Run Legends ⚾ (Portfolio Repository)
 
 ![Home Run Legends promotional artwork — Become a Home Run Legend](media/hero.jpg)
 
